@@ -78,6 +78,6 @@ Bellabeat could reinforce this message through educational social media content 
 - Correlations do not establish causation.
 
 ## Project Materials
-- [View the Google Sheets analysis workbook.] (https://docs.google.com/spreadsheets/d/17jbvhQDGGG8ynV1ROJDE4dbZVKyjLdbNOVb8x4zPpEI/edit?usp=sharing) 
+- [View the Google Sheets analysis workbook.](https://docs.google.com/spreadsheets/d/17jbvhQDGGG8ynV1ROJDE4dbZVKyjLdbNOVb8x4zPpEI/edit?usp=sharing) 
 
 - The completed case study report is available as a PDF in this repository. 
