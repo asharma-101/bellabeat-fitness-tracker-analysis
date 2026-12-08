@@ -16,38 +16,38 @@ The dataset contains data from thirty-three FitBit users, rather than thirty as 
 
 Two datasets were selected for this project:
 
--dailyActivity_merged.csv
+- `dailyActivity_merged.csv`
 
--sleepDay_merged.csv
+- `sleepDay_merged.csv`
 
 ## Tools Used
--Google Doc - documentation of process, findings, and recommendations
+- Google Docs - documentation of process, findings, and recommendations
 
--Google Sheets - data exploration, preparation, calculations, pivot tables, XLOOKUP, and visualizations
+- Google Sheets - data exploration, preparation, calculations, pivot tables, XLOOKUP, and visualizations
 
 ## Analysis
 The analysis examined:
 
--daily activity patterns across the week
+- daily activity patterns across the week
 
--sedentary time compared with active time
+- sedentary time compared with active time
 
--relationships between active minutes and daily step counts
+- relationships between active minutes and daily step counts
 
--relationships between sleep durations and daily step counts
+- relationships between sleep durations and daily step counts
 
--relationships between sleep durations and active minutes
+- relationships between sleep durations and active minutes
 
--sleep duration patterns across the week 
+- sleep duration patterns across the week 
 
--relationships between time spent in bed and time asleep
+- relationships between time spent in bed and time asleep
 
 Daily activity and sleep records were matched by Id and date to explore relationships between the two datasets.
 
 ## Key Findings
 1. **Daily activity levels were relatively consistent throughout the week.** Average step counts showed only a small difference between weekdays and weekends.
 
-2. **Users averaged substantially more sedentary time than active time.** This suggests an opportunity to encourage greater awareness to users about daily movement habits.
+2. **Users averaged substantially more sedentary time than active time.** This suggests an opportunity to encourage greater awareness among users about daily movement habits.
 
 3. **Users with higher active minutes generally recorded higher daily steps.** The correlation coefficient was 0.7.
 
@@ -65,19 +65,19 @@ Bellabeat should market the Time watch as an everyday wellness companion that he
 Bellabeat could reinforce this message through educational social media content and its mobile app. Social media campaigns could share wellness tips and explain the benefits of monitoring activity and sleep, while the app could provide daily summaries and progress tracking to help users recognize patterns and monitor their habits over time.
 
 ## Limitations
--The dataset is from 2016, so it may not represent current wearable-device usage.
+- The dataset is from 2016, so it may not represent current wearable-device usage.
 
--The sample is relatively small, with 33 unique users in the activity dataset and 24 in the sleep dataset.
+- The sample is relatively small, with 33 unique users in the activity dataset and 24 in the sleep dataset.
 
--The data represents Fitbit users, not necessarily Bellabeat customers or its target audience.
+- The data represents FitBit users, not necessarily Bellabeat customers or its target audience.
 
--The observation period selected was approximately one month.
+- The observation period selected was approximately one month.
 
--Differences in device wear time and missing sleep records may affect the results.
+- Differences in device wear time and missing sleep records may affect the results.
 
--Correlations do not establish causation.
+- Correlations do not establish causation.
 
 ## Project Materials
--View the Google Sheets analysis workbook. https://docs.google.com/spreadsheets/d/17jbvhQDGGG8ynV1ROJDE4dbZVKyjLdbNOVb8x4zPpEI/edit?usp=sharing 
+- [View the Google Sheets analysis workbook.] (https://docs.google.com/spreadsheets/d/17jbvhQDGGG8ynV1ROJDE4dbZVKyjLdbNOVb8x4zPpEI/edit?usp=sharing) 
 
--The completed case study report is available as a PDF in this repository. 
+- The completed case study report is available as a PDF in this repository. 
