@@ -6,7 +6,7 @@ In this case study, I am taking on the role of a junior data analyst on the mark
 
 Bellabeat’s mission is to empower women with knowledge to live longer,  healthier lives. My objective is to gain insights that will help guide the marketing team’s strategy for the company. 
 
-The dataset I will be using is FitBit Fitness Tracker Data, made available through Mobius on Kaggle
+The dataset I will be using is FitBit Fitness Tracker Data, made available through Mobius on Kaggle.
 
 ## Business Task
 Identify patterns in users' activity levels, daily routines, and other health metrics to develop data-driven recommendations for Bellabeat's marketing strategy.
